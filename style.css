@@ -1,0 +1,57 @@
+/* ============ JavaScript Assignment - Styling ============ */
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  background: #f4f6f9;
+  color: #222;
+}
+h1 {
+  text-align: center;
+  color: #1f4e79;
+}
+h2 {
+  background: #1f4e79;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 40px;
+}
+.question {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 15px 0;
+}
+.question h3 {
+  margin-top: 0;
+  color: #1f4e79;
+}
+button {
+  background: #2e75b6;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #1f4e79;
+}
+.output {
+  margin-top: 10px;
+  padding: 10px;
+  background: #eef3f8;
+  border-radius: 5px;
+  min-height: 20px;
+}
+table {
+  border-collapse: collapse;
+}
+th, td {
+  padding: 4px 12px;
+  text-align: left;
+}
